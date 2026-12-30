@@ -21,13 +21,14 @@ A native Android application for EcoStay Retreat, an eco-friendly resort. Guests
 | <img src="screenshots/activities.png" width="200"> | <img src="screenshots/my-bookings.png" width="200"> | <img src="screenshots/eco-tips.png" width="200"> |
 
 ## Tech Stack
-Java, Android Studio, XML layouts, Firebase
+Java, Android Studio, XML layouts, Firebase Authentication, Firebase Realtime Database
 
 ## How to Run
 1. Open the project in Android Studio
-2. Create a Firebase project, register the app with package name `com.example.ecostay` and add your own `google-services.json` to the `app/` folder
-3. Enable email/password sign-in in Firebase Authentication
-4. Run on an emulator or a device with Android 8.0 or higher
+2. Create a Firebase project and register the app with package name `com.example.ecostay`
+3. Download `google-services.json` and place it in the `app/` folder
+4. Enable email/password sign-in in Firebase Authentication and create a Realtime Database
+5. Run on an emulator or a device with Android 8.0 or higher
 
 ## Known Limitations
 - Payments, notifications and admin features from the design are not implemented
